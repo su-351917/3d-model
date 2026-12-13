@@ -172,9 +172,59 @@ for name,label,feature,L,B,H in [
     carrier(name,L,B,H)
     save(name,label,feature,L)
 
+def submarine(L,B,R,sail,height,flat,spine):
+    rows=[]
+    for z,a in [(-.5,.075),(-.44,.23),(-.33,.66),(-.21,.95),(-.12,1),(.23,1),(.38,.96),(.45,.77),(.485,.44),(.5,.12)]:
+        def curve(k):
+            return math.copysign(abs(k)**flat,k)
+        rows.append([(B*.5*a*curve(math.cos(i*math.pi/8)),R*(a*curve(math.sin(i*math.pi/8))-.56),z*L)
+                     for i in range(16)])
+    for p,q in zip(rows,rows[1:]):
+        for i in range(16):
+            j=(i+1)%16
+            face('charcoal' if i in range(2,6) else 'night',p[i],p[j],q[j],q[i])
+    face('night',*reversed(rows[0]))
+    face('night',*rows[-1])
+    y=.44*R
+    if spine:
+        block(0,y-.84,-L*.045,B*.66,spine+.84,L*.518,'charcoal',.77,top='night',cut=.36)
+    base=y+spine
+    block(0,base-.63,L*sail,B*.32,height+.63,L*.133,'night',.74,-height*.15,'slate',.41)
+    block(0,base+height-.11,L*sail,.19*B,.3,L*.06,'charcoal',.91)
+    for j in (0,1):
+        block(0,base+height,L*(sail-.024*j),B*.022,height*(.4-.13*j),B*.022,'slate')
+    for side in (-1,1):
+        block(side*.42*B,-.58*R,-.402*L,B*.87,R*.118,.082*L,'charcoal',.8,-.01*L)
+    block(0,-1.39*R,-.416*L,.119*B,1.85*R,.077*L,'night',.66,-.023*L)
+    if flat<.85:
+        block(0,y-.55,.283*L,.64*B,.67,.16*L,'slate',.78)
+    if sail>.1:
+        block(0,base+.52*height,L*sail,B*.88,.095*R,.035*L,'charcoal',.91)
+
+for name,label,feature,*args in [
+ ('foxtrot','フォックストロット級','細い船体と長い上部甲板',90,8,4,.045,5,.79,1),
+ ('kilo','キロ級','丸い艦首と短い船体',75,11,5,.095,5,1,0),
+ ('victor-iii','ヴィクターIII級','流線形の船体と低いセイル',105,11,5,.124,4,1,0),
+ ('oscar-ii','オスカーII級','幅広の肩と中央寄りのセイル',155,19,6,.049,6,.68,0),
+ ('typhoon','タイフーン級','非常に広い背と後寄りのセイル',175,25,8,-.096,7,.59,1),
+ ('delta-iv','デルタIV級','高く長い背の張り出し',165,13,6,.163,6,.94,4),
+ ('november','ノヴェンバー級','細長い胴と前寄りの高いセイル',110,10,4.8,.17,6,1,0)]:
+    submarine(*args)
+    save(name,label+'（潜水艦）',feature,args[0])
+
 surfaces=[
  ('kirov','キーロフ級（原子力巡洋艦）','高い塔と長い前甲板',250,29,11,.085,18,1.72,1,13,[.32]),
  ('slava','スラヴァ級','両舷の段状突起と後部甲板',185,21,8,.12,12,1.5,1,6,[.34]),
+ ('sverdlov','スヴェルドロフ級巡洋艦','細長い船体と前後の段差',210,22,8,.14,10,1.27,2,0,[.35,.26,-.299,-.39]),
+ ('kotlin','コトリン級駆逐艦','低い艦橋と二本の煙突',125,13,5,.15,7,1.11,2,0,[.33,-.35]),
+ ('kashin','カシン級駆逐艦','高い中央構造と細い船尾',145,16,6,.13,9,1.3,2,0,[.34,-.29]),
+ ('kresta-i','クレスタI級巡洋艦','細塔と低い後部構造',155,18,7,.13,10,1.63,1,4,[.32]),
+ ('kresta-ii','クレスタII級巡洋艦','前寄りの幅広い塔と高い後部構造',160,18,7,.17,12,1.23,2,8,[.34]),
+ ('kara','カラ級巡洋艦','高い塔と大きな後部構造',175,19,8,.108,13,1.6,1,10,[.33,.235]),
+ ('kynda','キンダ級巡洋艦','中央寄りの塔と前後の低い突起',145,16,6,.074,9,1.81,1,0,[.29,-.29,-.385]),
+ ('sovremenny','ソヴレメンヌイ級駆逐艦','前後の突起と角張った艦橋',155,18,7,.14,11,1.44,2,0,[.34,-.345]),
+ ('udaloy','ウダロイ級駆逐艦','長い後部甲板と二段の前甲板',165,19,7,.103,10,1.34,1,9,[.34,.253]),
+ ('osa','オーサ級高速艇','短い船体と低い中央キャビン',40,8,2,.034,3.9,.78,0,0,[.32,-.34]),
 ]
 for name,label,feature,*args in surfaces:
     surface(*args)

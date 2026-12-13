@@ -1,30 +1,98 @@
 {
   "blender": "4.3.2",
-  "passed": 6,
+  "passed": 23,
   "files": {
     "admiral-kuznetsov.gltf": {
       "triangles": 1224,
       "sha256": "14eaca854ce6b84282299a69b70e9a39c86c9c76c6d1810284fbcc75f396f4e7"
     },
+    "delta-iv.gltf": {
+      "triangles": 568,
+      "sha256": "b0bd2684bf6a3b4c3f172459a2efd306e6c1f5c5b9c0524c710432529a62e9ac"
+    },
+    "foxtrot.gltf": {
+      "triangles": 568,
+      "sha256": "22916ec469cfc77e663a2ca58e8929473fee0060b45ad4e24d99c1921383b038"
+    },
+    "kara.gltf": {
+      "triangles": 888,
+      "sha256": "cdeaac1608b95bfe6dd5c466f1fd7292f1f1236dfc0eb2729b5dca42d223df06"
+    },
+    "kashin.gltf": {
+      "triangles": 556,
+      "sha256": "065a5a395cf51f0374c68c71e3b5de8e53992701a10b66092c5c44335419e5cc"
+    },
     "kiev.gltf": {
       "triangles": 1312,
       "sha256": "02dd4328befb4e10f825855fa02735e586c5fdfd3c25cd528b5bbcebc4e5fabd"
+    },
+    "kilo.gltf": {
+      "triangles": 512,
+      "sha256": "b8367614be2833effbe40f273f9bbaf4d702616919ddc4e4085f8a6b87c45693"
     },
     "kirov.gltf": {
       "triangles": 860,
       "sha256": "f34c12a077a86bfcc0bb0cac3417306ff305097a0557756eafca3759b1addd7a"
     },
+    "kotlin.gltf": {
+      "triangles": 556,
+      "sha256": "8436d55d2c14e8683b1459c2a2956bb1e31978bf69ad354fdf6170fedd4a0291"
+    },
+    "kresta-i.gltf": {
+      "triangles": 860,
+      "sha256": "90366c05a03320f3811bcde9213ed685db18049e23e31ddaf1fc8404835d0954"
+    },
+    "kresta-ii.gltf": {
+      "triangles": 664,
+      "sha256": "452b0f71e29d9fe02f221b0f4e72aad69d5225cf00c83ab69b0706240924d506"
+    },
+    "kynda.gltf": {
+      "triangles": 780,
+      "sha256": "2c053425bcc0fcca51e121f9f8708dcd01bc63a7fceb36c8ca9d5312d2c357f9"
+    },
     "moskva.gltf": {
       "triangles": 904,
       "sha256": "b853dba40a7cdc54038d6e6316c2ed60fe42503717cbf08400beeaeb2e776bad"
+    },
+    "november.gltf": {
+      "triangles": 540,
+      "sha256": "124a80bbbb89c71ad1c98315e1017c75fd6061db0b35d54633035ca9324a5a46"
+    },
+    "osa.gltf": {
+      "triangles": 500,
+      "sha256": "9021c7a4467ab00f26135c807fc27db4d510115598b82961041857c231be8d05"
+    },
+    "oscar-ii.gltf": {
+      "triangles": 540,
+      "sha256": "6d99e0011e287262565d73551597d94234ff04588cda40a04acf4602571f6534"
     },
     "slava.gltf": {
       "triangles": 860,
       "sha256": "19965d05632b6307e9b924c541c2d0ba36d82172feff2afecbed6973dcf67483"
     },
+    "sovremenny.gltf": {
+      "triangles": 780,
+      "sha256": "5daebe9660005aefa61f16346abb0302ff4637af793f5783d3cbc941fe25d005"
+    },
+    "sverdlov.gltf": {
+      "triangles": 612,
+      "sha256": "f2cd0550424ebc64a1db9ea0656f91b0ffd2406c2d1c27206e73540244501628"
+    },
+    "typhoon.gltf": {
+      "triangles": 568,
+      "sha256": "d33cf31259d8057065133679c6e9b80e584dc7a9b0702f213f0c6220ff54e0bc"
+    },
+    "udaloy.gltf": {
+      "triangles": 664,
+      "sha256": "b578eba0c51f4bd48b61848255b05c1e27a5c557c04abd400c61bfdfc0430152"
+    },
     "ulyanovsk-unfinished.gltf": {
       "triangles": 1252,
       "sha256": "9699b531a8757b570ce1701863cb557ae8c4eca5ee66bfeecdc002ff4ae40d86"
+    },
+    "victor-iii.gltf": {
+      "triangles": 540,
+      "sha256": "c2784a08ce689614768c311c1a9fa2c8e03c93bc7daae8f623b476b118b2ff2d"
     }
   }
 }
