@@ -71,12 +71,25 @@ def surface(b,style):
         for s in [-1,1]:
             block("mist",.77,.54,.055,peak*.67,.055,s*.12,lean=.35)
     for z in [.49,.49-gap][:stacks]:
-        block('mist',z,.54,b*.33,tower+.34,.48,taper=.83,lean=-rake,n=10)
-        block('stripe',z-rake,.54+tower+.33,b*.29,.12,.41,n=10)
+        block('mist',z,.54,b*.33,tower+.34,.48,taper=.83,lean=-rake,n=4 if slug=="benson" else 10)
+        block('stripe',z-rake,.54+tower+.33,b*.29,.12,.41,n=4 if slug=="benson" else 10)
     block('steel',-1.77,.33,b*.64,aft,1.08,cap='deck')
     mast(-1.65,.33+aft,peak*.63)
     for x in [-.39*b,.39*b]:
         block('foam',-.29,.46,.15,.16,.78,x,taper=.64,n=8,cap='sand')
+    if slug in ('brooklyn','st-louis','atlanta'):
+        block('steel',2.01,.54,.52,.25,.43,cap='deck')
+        block('mist',2.01,.79,.35,.16,.34,taper=.8)
+    if slug in ('northampton','portland','wichita'):
+        block('steel',-1.32,.34,b*.84,.34,.82,cap='deck')
+        for s in (-1,1):
+            block('sand',-1.39,.65,.052,.61,.062,s*.38,lean=-.32)
+    if slug in ('benson','gleaves'):
+        block('steel',2.11,.34,b*.81,.116,1.93,cap='deck')
+    if slug in ('gearing','allen-m-sumner'):
+        block('slate',1.4,.86,b*.74,.075,.65)
+    if slug=='buckley':
+        block('steel',-.64,.53,.63,.12,.94,cap='deck')
     # Solid deck silhouettes
     for z,level in [(3.17,.34),(2.36,.55),(-2.91,.34),(-2.15,.33+aft)]:
         if z< -2 and z> -2.5 and stacks==1:
@@ -226,6 +239,21 @@ fleet = [
     ('lst-1',100,1.73,transport,'lst'),
     ('lcvp',11,2.8,transport,'boat'),
     ('liberty',135,1.34,transport,'cargo'),
+    ('pensacola',180,1.1,surface,(.36,1.51,.2,2,.31,1.87)),
+    ('northampton',185,1.09,surface,(.42,1.46,.12,2,.47,1.69)),
+    ('portland',185,1.13,surface,(.47,1.26,.19,2,.41,1.74)),
+    ('new-orleans',180,1.07,surface,(.51,.89,.06,2,.39,1.38)),
+    ('wichita',185,1.15,surface,(.62,1.49,.16,2,.44,1.44)),
+    ('brooklyn',185,1.04,surface,(.41,1.04,.04,2,.32,1.49)),
+    ('st-louis',185,1.08,surface,(.49,1.38,.03,2,.49,1.33)),
+    ('atlanta',165,.99,surface,(.38,.84,.09,2,.35,1.25)),
+    ('allen-m-sumner',115,1.11,surface,(.49,1.02,.12,2,.43,1.32)),
+    ('gearing',120,1.04,surface,(.44,1.48,.08,2,.33,1.52)),
+    ('benson',105,1,surface,(.33,1.1,.13,2,.4,1.63)),
+    ('gleaves',105,1.02,surface,(.34,1.25,.19,2,.3,1.36)),
+    ('buckley',95,1.15,surface,(.39,0,.12,1,.27,1.42)),
+    ('balao',95,.87,submarine,(.26,1.3,.38,3)),
+    ('tench',95,.9,submarine,(-.09,1.1,.56,2)),
 ]
 
 if __name__=='__main__':
