@@ -1,0 +1,75 @@
+{
+  "blender": "4.3.2",
+  "passed": [
+    {
+      "file": "fuso-class.gltf",
+      "triangles": 3204,
+      "game_xyz": [
+        32.0,
+        65.5,
+        210.0
+      ],
+      "sha256": "a003896d0119d2f70459981ec3eb9099fc781b03d1d3308732bf71bc541450db"
+    },
+    {
+      "file": "ise-class-aviation.gltf",
+      "triangles": 3064,
+      "game_xyz": [
+        32.0,
+        58.2,
+        215.0
+      ],
+      "sha256": "5b939e59bad87cf6a12b7b3f2823c02d4a17467611446cab5a0d6edd1b9316b7"
+    },
+    {
+      "file": "ise-class.gltf",
+      "triangles": 3036,
+      "game_xyz": [
+        32.0,
+        58.2,
+        215.0
+      ],
+      "sha256": "4713c413b11ad06f2ef7a7dcca647030d8823a88b1f03aaeb13381321d8428a1"
+    },
+    {
+      "file": "kongo-class-fast.gltf",
+      "triangles": 2784,
+      "game_xyz": [
+        30.0,
+        52.55,
+        220.0
+      ],
+      "sha256": "9d72c1262ac6755a0440191234c3f348a773c76aef2294cdc594a8d4c6e479b7"
+    },
+    {
+      "file": "musashi-1944.gltf",
+      "triangles": 2840,
+      "game_xyz": [
+        40.0,
+        58.5,
+        260.0
+      ],
+      "sha256": "8f100a3f38b2441845add8caadbff6ce09b1a893acc47072cb736c0d4985c8cc"
+    },
+    {
+      "file": "nagato-class.gltf",
+      "triangles": 2812,
+      "game_xyz": [
+        34.0,
+        60.2,
+        225.0
+      ],
+      "sha256": "f0a2a4b10da308239c773e719b111359a0350e769cce1193691063beb7e2745b"
+    },
+    {
+      "file": "yamato-1945.gltf",
+      "triangles": 3008,
+      "game_xyz": [
+        40.0,
+        58.5,
+        260.0
+      ],
+      "sha256": "ec45de88b9ce568917af579354c4023c605fedddf1bdb3c8e36565831d3e8282"
+    }
+  ]
+}
