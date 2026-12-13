@@ -1,0 +1,30 @@
+{
+  "blender": "4.3.2",
+  "passed": 6,
+  "files": {
+    "admiral-kuznetsov.gltf": {
+      "triangles": 1224,
+      "sha256": "14eaca854ce6b84282299a69b70e9a39c86c9c76c6d1810284fbcc75f396f4e7"
+    },
+    "kiev.gltf": {
+      "triangles": 1312,
+      "sha256": "02dd4328befb4e10f825855fa02735e586c5fdfd3c25cd528b5bbcebc4e5fabd"
+    },
+    "kirov.gltf": {
+      "triangles": 860,
+      "sha256": "f34c12a077a86bfcc0bb0cac3417306ff305097a0557756eafca3759b1addd7a"
+    },
+    "moskva.gltf": {
+      "triangles": 904,
+      "sha256": "b853dba40a7cdc54038d6e6316c2ed60fe42503717cbf08400beeaeb2e776bad"
+    },
+    "slava.gltf": {
+      "triangles": 860,
+      "sha256": "19965d05632b6307e9b924c541c2d0ba36d82172feff2afecbed6973dcf67483"
+    },
+    "ulyanovsk-unfinished.gltf": {
+      "triangles": 1252,
+      "sha256": "9699b531a8757b570ce1701863cb557ae8c4eca5ee66bfeecdc002ff4ae40d86"
+    }
+  }
+}
