@@ -1,0 +1,35 @@
+{
+  "blender": "4.3.2",
+  "checks": [
+    "buffer bounds",
+    "indices",
+    "finite positions",
+    "min/max",
+    "triangle area",
+    "Blender import",
+    "mesh validation",
+    "game length"
+  ],
+  "passed": [
+    {
+      "file": "enterprise-cv-6.gltf",
+      "triangles": 1308,
+      "sha256": "8313c840d99039a2e40a2c4ec1d430a764b1e69f57193b5e0a7cd7368bf12e66"
+    },
+    {
+      "file": "essex-cv-9.gltf",
+      "triangles": 1336,
+      "sha256": "6826554d8e063fa86607db1e9d3407bc792b78e0dd836fc96c2f25fa048e5c7f"
+    },
+    {
+      "file": "iowa-bb-61.gltf",
+      "triangles": 1284,
+      "sha256": "a88835b5235163f4aa9ae017a556c916170debb7616c656374d78cd0771bd9f1"
+    },
+    {
+      "file": "north-carolina-bb-55.gltf",
+      "triangles": 1284,
+      "sha256": "e5276df3cc04480602587b6ef7ab43a0128662cccb9f3dd92ad27c7ff272ee12"
+    }
+  ]
+}
