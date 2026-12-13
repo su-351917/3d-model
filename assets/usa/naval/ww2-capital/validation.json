@@ -30,6 +30,71 @@
       "file": "north-carolina-bb-55.gltf",
       "triangles": 1284,
       "sha256": "e5276df3cc04480602587b6ef7ab43a0128662cccb9f3dd92ad27c7ff272ee12"
+    },
+    {
+      "file": "lexington-cv-2.gltf",
+      "triangles": 1308,
+      "sha256": "c160fd59796acf26b86eab40908a61a37177b076f9e1ff2fe1fc8bd3b5a36265"
+    },
+    {
+      "file": "wasp-cv-7.gltf",
+      "triangles": 1336,
+      "sha256": "b0abca026de707f02cb934582962f14d8e3d4803907cc447ad762e6be76ce2da"
+    },
+    {
+      "file": "ranger-cv-4.gltf",
+      "triangles": 1588,
+      "sha256": "bb05b6284db59f77718cab0c923971d9bc1355b022b734098184468e26689467"
+    },
+    {
+      "file": "independence-cvl-22.gltf",
+      "triangles": 1476,
+      "sha256": "b41d3638cee1cefc6907f58f06d7262911e41e953104424d7dc1ba7545ff563a"
+    },
+    {
+      "file": "casablanca-cve-55.gltf",
+      "triangles": 1252,
+      "sha256": "147b6d74abe725e5cfa82e456d0743ba9ebbd1ab2e4b8f0cf0cbc42cdf33e270"
+    },
+    {
+      "file": "bogue-cve-9.gltf",
+      "triangles": 1252,
+      "sha256": "ddf23d669bc30340555104eb8e13ca578bd91c3304c5ef3c7a6d58441de2e433"
+    },
+    {
+      "file": "south-dakota-bb-57.gltf",
+      "triangles": 1228,
+      "sha256": "42bb2199907e999857779961f0f9b56963b422b103c99e27185a90fc20877a96"
+    },
+    {
+      "file": "pennsylvania-bb-38.gltf",
+      "triangles": 1344,
+      "sha256": "85f244ec39a6d56a184e3a3a028ff27f4412b3a74179c62dcdeb2140d39f9532"
+    },
+    {
+      "file": "colorado-bb-45.gltf",
+      "triangles": 1496,
+      "sha256": "fbb2509d0799fb0baf7ddf73ef8d22e892bfefb3668d3450fa0d9cf4fbaa783a"
+    },
+    {
+      "file": "tennessee-bb-43.gltf",
+      "triangles": 1296,
+      "sha256": "2ac16d7fb085b213daeada988018060feff12e519648f6343c8bc3376c403b3c"
+    },
+    {
+      "file": "new-mexico-bb-40.gltf",
+      "triangles": 1352,
+      "sha256": "24871b0ae967e36d02a129a56688979c2fd1122582da5a78fb5b15f1c00679b0"
+    },
+    {
+      "file": "nevada-bb-36.gltf",
+      "triangles": 1244,
+      "sha256": "f72e155188fc54fc3306ceada5847799778eb888c26f07b920cf6a5af302351b"
+    },
+    {
+      "file": "alaska-cb-1.gltf",
+      "triangles": 1228,
+      "sha256": "e310db15f37699667ec2b875773b1503bc4b0b95e6919bbc8458243aabe4527a"
     }
   ]
 }

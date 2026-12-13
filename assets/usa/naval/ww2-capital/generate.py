@@ -19,6 +19,58 @@ SHIPS = [
  [
   "North Carolina BB-55",
   "https://www.history.navy.mil/research/histories/ship-histories/danfs/n/north-carolina-iii.html"
+ ],
+ [
+  "Lexington CV-2",
+  "https://www.history.navy.mil/research/histories/ship-histories/danfs/l/lexington-cv-2-iv.html"
+ ],
+ [
+  "Wasp CV-7",
+  "https://www.history.navy.mil/research/histories/ship-histories/danfs/w/wasp-viii.html"
+ ],
+ [
+  "Ranger CV-4",
+  "https://www.history.navy.mil/research/histories/ship-histories/danfs/r/ranger-ix.html"
+ ],
+ [
+  "Independence CVL-22",
+  "https://www.history.navy.mil/research/histories/ship-histories/danfs/i/independence-iv.html"
+ ],
+ [
+  "Casablanca CVE-55",
+  "https://www.history.navy.mil/research/histories/ship-histories/danfs/c/casablanca.html"
+ ],
+ [
+  "Bogue CVE-9",
+  "https://www.history.navy.mil/research/histories/ship-histories/danfs/b/bogue-i.html"
+ ],
+ [
+  "South Dakota BB-57",
+  "https://www.history.navy.mil/research/histories/ship-histories/danfs/s/south-dakota-ii.html"
+ ],
+ [
+  "Pennsylvania BB-38",
+  "https://www.history.navy.mil/content/history/nhhc/research/histories/ship-histories/danfs/p/pennsylvania-ii.html"
+ ],
+ [
+  "Colorado BB-45",
+  "https://www.history.navy.mil/research/histories/ship-histories/danfs/c/colorado-iii.html"
+ ],
+ [
+  "Tennessee BB-43",
+  "https://www.history.navy.mil/research/histories/ship-histories/danfs/t/tennessee-bb-43-v.html"
+ ],
+ [
+  "New Mexico BB-40",
+  "https://www.history.navy.mil/research/histories/ship-histories/danfs/n/new-mexico.html"
+ ],
+ [
+  "Nevada BB-36",
+  "https://www.history.navy.mil/content/history/nhhc/research/histories/ship-histories/danfs/n/nevada-ii.html"
+ ],
+ [
+  "Alaska CB-1",
+  "https://www.history.navy.mil/content/history/nhhc/research/histories/ship-histories/danfs/a/alaska-iii.html"
  ]
 ]
 # Stylised game envelopes and graphic motifs
@@ -149,17 +201,25 @@ def build(i):
                 block(0,h,z,12,base,12,'navy',.34)
                 block(0,h+base,z,13,4,13,'grey',.29,.78,cap='light')
                 block(0,h+base+2,z+s*10,3,1.45,10,'shade',0)
-        for z,u in ((f,t),(-f,t*(.97 if style in ('tripod','cage') else .45))):
+        aft_ratio = dict(tripod=.97,cage=.97,step=.73,low=.3,block=.6).get(style,.45)
+        for z,u in ((f,t),(-f,t*aft_ratio)):
             w = 8 if style in ('tripod','cage','cruiser') else 12
             block(0,h+3,z,w,u,w+1,'grey',.24,.54)
             for j in range(3):
                 a = h+3+u*(.38+.24*j)
                 block(0,a,z,w+3-j,1,w+1-j,'light',.22)
                 block(0,a+1,z,w+1-j,1,w-j,'shade',.22)
+            if style=='cage':
+                for s in (-1,1):
+                    for j in (-1,0,1):
+                        block(s*4,h+3,z+j*4,.68,u,.68,'light',0,1,-j*3)
+            if style=='step':
+                block(0,h+3,z-4,10,u*.65,9,'grey',.09,.84,cap='navy')
             if style=='tripod':
                 for s in (-1,1):
                     block(s*2,h+3,z-8,1,u,1,'light',0,1,8)
-            mast(0,h+3+u,z,11 if z>0 else 7)
+            if z>0 or style!='low':
+                mast(0,h+3+u,z,11 if z>0 else 7)
         if style in ('swift','twin','cage'):
             for s in (-1,1):
                 stack(0,h+3,s*length*(.05 if style=='twin' else .039),8,t*.64,10)
